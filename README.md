@@ -13,8 +13,7 @@ Everything stays on your Mac. There's no account, no sign-in and no tracking.
 
 ## Download
 
-**[Download the newest version](https://github.com/b-frazier/seekers/releases/latest)**: under
-*Assets*, click `Seekers-<version>.dmg`.
+**Download the newest version**: Go [here](https://github.com/b-frazier/seekers/releases/latest) and click `Seekers-<version>.dmg`.
 
 It runs on macOS 13 (Ventura) or later, on any Mac: Apple silicon or Intel.
 
